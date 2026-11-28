@@ -1,33 +1,25 @@
-# DirtyFly
+# Dirty Fly
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+Videojuego 2D de destreza y supervivencia urbana (*endless runner* / arcade) inspirado en las mecánicas de impulso de *Flappy Bird*, ambientado en la Ciudad Autónoma de Buenos Aires. El jugador controla a una mosca que debe esquivar desechos, corrientes de aire y amenazas urbanas porteñas para lograr la mayor puntuación.
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+## Integrantes
+- **León López Gallo** — Laboratorio y Programación Orientada a Objetos (5.º año)
 
-## Platforms
+## Tecnologías utilizadas
+- **Lenguaje:** Java 17
+- **Framework:** LibGDX 1.12.1 (plantilla *Classic*)
+- **Módulos:** `core` (lógica del juego) y `lwjgl3` (lanzador de escritorio)
+- **Build tool:** Gradle
 
-- `core`: Main module with the application logic shared by all platforms.
-- `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
+## Documentación del proyecto
+- **Propuesta formal en la Wiki:** [Ver Propuesta del Proyecto - Dirty Fly](https://github.com/Leon08-7/DirtyFly/wiki)
 
-## Gradle
+## Cómo clonar y ejecutar el proyecto
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
+### Requisitos previos
+- **JDK 17** o superior instalado y configurado en el sistema.
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `lwjgl3:jar`: builds application's runnable jar, which can be found at `lwjgl3/build/libs`.
-- `lwjgl3:run`: starts the application.
-- `test`: runs unit tests (if any).
-
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+### Clonar el repositorio
+```bash
+git clone [https://github.com/Leon08-7/DirtyFly](https://github.com/Leon08-7/DirtyFly)
+cd "C:\Users\leonl\Desktop\Proyecto LPOO - Dirty Fly"
